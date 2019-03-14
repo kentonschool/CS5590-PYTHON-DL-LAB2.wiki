@@ -32,9 +32,9 @@ Download the entire project and download pandas, numpy, scikit-learn, matplotlib
 ### Functions used outside of libraries (Note the custom tokenize)
 ![](https://i.ibb.co/hFjQ7FZ/Part3-1.jpg)
 ### Getting the top 10 trigrams
-![](https://i.ibb.co/Kw7s7g7/Part3-3.jpg)
+![](https://i.ibb.co/Kw7s7g7/Part3-2.jpg)
 ### Showing the results
-![](https://i.ibb.co/pd6wQk9/Part3-2.jpg)  
+![](https://i.ibb.co/pd6wQk9/Part3-3.jpg)  
   
 ## Output:
 ### Top 10 trigrams
