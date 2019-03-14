@@ -50,5 +50,5 @@ Download the entire project and download pandas, numpy, scikit-learn, matplotlib
 ![](https://i.ibb.co/HrrN45S/Part4-2.jpg) 
   
 ## Output:  
-### Before / After EDA Comparrison
+### Before / After EDA Comparison
 ![](https://i.ibb.co/2s2GLRG/Part4Out.jpg)
